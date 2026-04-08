@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đề Ôn Tập Số 1</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Cấu hình và tải MathJax để render công thức Toán học -->
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        body { font-family: 'Times New Roman', Times, serif; font-size: 1.125rem; line-height: 1.6; color: #1f2937; background-color: #f9fafb; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 2rem; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); }
+        .question-block { margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px dashed #e5e7eb; }
+        .options-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 0.5rem; }
+        .tf-table { width: 100%; margin-top: 0.5rem; border-collapse: collapse; }
+        .tf-table td { padding: 0.5rem; border: 1px solid #e5e7eb; }
+        .tf-table td:first-child { width: 70%; }
+        .explanation { background-color: #f0fdf4; border-left: 4px solid #22c55e; padding: 1rem; margin-top: 1rem; font-size: 1rem; display: none; }
+        .correct-text { color: #16a34a; font-weight: bold; }
+        .incorrect-text { color: #dc2626; font-weight: bold; }
+        input[type="text"] { border: 1px solid #d1d5db; border-radius: 0.25rem; padding: 0.25rem 0.5rem; width: 100px; }
+        .part-title { font-weight: bold; font-size: 1.25rem; text-transform: uppercase; margin-top: 2rem; margin-bottom: 1rem; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="text-center font-bold text-2xl mb-8">
+        ⌘ ĐỀ ÔN TẬP _ SỐ 1 ⌘
+    </div>
+
+    <!-- PHẦN I -->
+    <div class="part-title">PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn.</div>
+    
+    <div class="question-block" id="p1-q1">
+        <p><b>Câu 1.</b> Trong một trường trung học phổ thông, khối 10 có 200 học sinh nam và 250 học sinh nữ. Có bao nhiêu cách chọn 2 học sinh của khối 10 đi dự đại hội trong đó có 1 học sinh nam và 1 học sinh nữ?</p>
+        <div class="options-grid">
+            <label><input type="radio" name="p1q1" value="A"> A. $450$</label>
+            <label><input type="radio" name="p1q1" value="B"> B. $50000$</label>
+            <label><input type="radio" name="p1q1" value="C"> C. $200$</label>
+            <label><input type="radio" name="p1q1" value="D"> D. $250$</label>
+        </div>
+        <div class="explanation">
+            <b>Lời giải:</b> Chọn 1 nam có 200 cách, chọn 1 nữ có 250 cách. Theo quy tắc nhân, số cách chọn là: $200 \times 250 = 50000$ cách. <b>Đáp án: B</b>
+        </div>
+    </div>
+
+    <div class="question-block" id="p1-q2">
+        <p><b>Câu 2.</b> Một nhóm có 6 học sinh gồm 4 nam và 2 nữ. Hỏi có bao nhiêu cách chọn ra 3 học sinh trong đó có đúng 2 học sinh nam?</p>
+        <div class="options-grid">
+            <label><input type="radio" name="p1q2" value="A"> A. $24$</label>
+            <label><input type="radio" name="p1q2" value="B"> B. $12$</label>
+            <label><input type="radio" name="p1q2" value="C"> C. $6$</label>
+            <label><input type="radio" name="p1q2" value="D"> D. $30$</label>
+        </div>
+        <div class="explanation">
+            <b>Lời giải:</b> Chọn 3 học sinh có đúng 2 nam, nghĩa là chọn 2 nam và 1 nữ.<br>
+            Số cách chọn 2 nam từ 4 nam: $C_4^2 = 6$<br>
+            Số cách chọn 1 nữ từ 2 nữ: $C_2^1 = 2$<br>
+            Tổng số cách: $6 \times 2 = 12$. <b>Đáp án: B</b>
+        </div>
+    </div>
+
+    <div class="question-block" id="p1-q3">
+        <p><b>Câu 3.</b> Từ các chữ số 1, 3, 5, 7 có thể lập được bao nhiêu số tự nhiên có bốn chữ số đôi một khác nhau?</p>
+        <div class="options-grid">
+            <label><input type="radio" name="p1q3" value="A"> A. $16$</label>
+            <label><input type="radio" name="p1q3" value="B"> B. $256$</label>
+            <label><input type="radio" name="p1q3" value="C"> C. $24$</label>
+            <label><input type="radio" name="p1q3" value="D"> D. $10$</label>
+        </div>
+        <div class="explanation">
+            <b>Lời giải:</b> Số các số tự nhiên có 4 chữ số khác nhau lập từ 4 chữ số đã cho là một hoán vị của 4 phần tử. Số cách lập là $P_4 = 4! = 24$. <b>Đáp án: C</b>
+        </div>
+    </div>
+
+    <div class="question-block" id="p1-q4">
+        <p><b>Câu 4.</b> Tìm số hạng chứa $x^3$ trong khai triển $(5-2x)^5$</p>
+        <div class="options-grid">
+            <label><input type="radio" name="p1q4" value="A"> A. $-2000x^3$</label>
+            <label><input type="radio" name="p1q4" value="B"> B. $2000x^3$</label>
+            <label><input type="radio" name="p1q4" value="C"> C. $250x^3$</label>
+            <label><input type="radio" name="p1q4" value="D"> D. $-250x^3$</label>
+        </div>
+        <div class="explanation">
+            <b>Lời giải:</b> Số hạng tổng quát: $T_{k+1} = C_5^k \cdot 5^{5-k} \cdot (-2x)^k$.<br>
+            Để có $x^3$ thì $k=3$. Khi đó số hạng là: $C_5^3 \cdot 5^2 \cdot (-2x)^3 = 10 \cdot 25 \cdot (-8x^3) = -2000x^3$. <b>Đáp án: A</b>
+        </div>
+    </div>
+
+    <div class="question-block" id="p1-q5">
+        <p><b>Câu 5.</b> Cho đường thẳng $\Delta: x - 2y + 3 = 0$. Vectơ nào sau đây không phải là vectơ chỉ phương của đường thẳng $\Delta$.</p>
+        <div class="options-grid">
+            <label><input type="radio" name="p1q5" value="A"> A. $\vec{u}=(4;-2)$</label>
+            <label><input type="radio" name="p1q5" value="B"> B. $\vec{v}=(-2;-1)$</label>
+            <label><input type="radio" name="p1q5" value="C"> C. $\vec{m}=(2;1)$</label>
+            <label><input type="radio" name="p1q5" value="D"> D. $\vec{q}=(4;2)$</label>
+        </div>
+        <div class="explanation">
+            <b>Lời giải:</b> Đường thẳng $\Delta$ có vectơ pháp tuyến $\vec{n} = (1;-2)$, suy ra vectơ chỉ phương $\vec{u_\Delta} = (2;1)$. Các vectơ cùng phương với $(2;1)$ là $(-2;-1)$ và $(4;2)$. Vectơ $(4;-2)$ không cùng phương. <b>Đáp án: A</b>
+        </div>
+    </div>
+
+    <div class="question-block" id="p1-q6">
+        <p><b>Câu 6.</b> Trong mặt phẳng $Oxy$, cho đường tròn $(C): (x+1)^2 + y^2 = 8$. Tọa độ tâm $I$ và bán kính đường tròn $(C)$ là</p>
+        <div class="options-grid" style="grid-template-columns: repeat(2, 1fr);">
+            <label><input type="radio" name="p1q6" value="A"> A. $I(1;0); R=2\sqrt{2}$</label>
+            <label><input type="radio" name="p1q6" value="B"> B. $I(0;1); R=2\sqrt{2}$</label>
+            <label><input type="radio" name="p1q6" value="C"> C. $I(-1;0); R=2\sqrt{2}$</label>
+            <label><input type="radio" name="p1q6" value="D"> D. $I(0;-1); R=2\sqrt{2}$</label>
+        </div>
+        <div class="explanation">
+            <b>Lời giải:</b> Phương trình đường tròn $(x-a)^2 + (y-b)^2 = R^2$. Ta có $a = -1, b = 0, R^2 = 8 \Rightarrow R = \sqrt{8} = 2\sqrt{2}$. Vậy tâm $I(-1;0)$ và $R=2\sqrt{2}$. <b>Đáp án: C</b>
+        </div>
+    </div>
+
+    <div class="question-block" id="p1-q7">
+        <p><b>Câu 7.</b> Phương trình đường tròn có tâm $I(1;2)$ và bán kính $R=5$ là</p>
+        <div class="options-grid" style="grid-template-columns: repeat(2, 1fr);">
+            <label><input type="radio" name="p1q7" value="A"> A. $x^2 + y^2 - 2x - 4y - 20 = 0$</label>
+            <label><input type="radio" name="p1q7" value="B"> B. $x^2 + y^2 + 2x + 4y + 20 = 0$</label>
+            <label><input type="radio" name="p1q7" value="C"> C. $x^2 + y^2 + 2x + 4y - 20 = 0$</label>
+            <label><input type="radio" name="p1q7" value="D"> D. $x^2 + y^2 - 2x - 4y + 20 = 0$</label>
+        </div>
+        <div class="explanation">
+            <b>Lời giải:</b> Phương trình là: $(x-1)^2 + (y-2)^2 = 25 \Leftrightarrow x^2 - 2x + 1 + y^2 - 4y + 4 - 25 = 0 \Leftrightarrow x^2 + y^2 - 2x - 4y - 20 = 0$. <b>Đáp án: A</b>
+        </div>
+    </div>
+
+    <div class="question-block" id="p1-q8">
+        <p><b>Câu 8.</b> Cho hypebol có phương trình chính tắc $\frac{x^2}{16} - \frac{y^2}{9} = 1$. Tiêu điểm của hypebol là</p>
+        <div class="options-grid" style="grid-template-columns: repeat(2, 1fr);">
+            <label><input type="radio" name="p1q8" value="A"> A. $F_1(-25;0)$ và $F_2(25;0)$</label>
+            <label><input type="radio" name="p1q8" value="B"> B. $F_1(-5;0)$ và $F_2(5;0)$</label>
+            <label><input type="radio" name="p1q8" value="C"> C. $F_1(-\sqrt{337};0)$ và $F_2(\sqrt{337};0)$</label>
+            <label><input type="radio" name="p1q8" value="D"> D. $F_1(-337;0)$ và $F_2(337;0)$</label>
+        </div>
+        <div class="explanation">
+            <b>Lời giải:</b> Ta có $a^2 = 16, b^2 = 9$. Đối với Hypebol, $c^2 = a^2 + b^2 = 16 + 9 = 25 \Rightarrow c = 5$. Vậy hai tiêu điểm là $F_1(-5;0)$ và $F_2(5;0)$. <b>Đáp án: B</b>
+        </div>
+    </div>
+
+    <div class="question-block" id="p1-q9">
+        <p><b>Câu 9.</b> Phương trình chính tắc của Elip có độ dài trục bé bằng 8 và tiêu cự bằng 4 là?</p>
+        <div class="options-grid">
+            <label><input type="radio" name="p1q9" value="A"> A. $\frac{x^2}{20} + \frac{y^2}{16} = 1$</label>
+            <label><input type="radio" name="p1q9" value="B"> B. $\frac{x^2}{48} + \frac{y^2}{16} = 1$</label>
+            <label><input type="radio" name="p1q9" value="C"> C. $\frac{x^2}{80} + \frac{y^2}{64} = 1$</label>
+            <label><input type="radio" name="p1q9" value="D"> D. $\frac{x^2}{64} + \frac{y^2}{16} = 1$</label>
+        </div>
+        <div class="explanation">
+            <b>Lời giải:</b> Độ dài trục bé $2b = 8 \Rightarrow b = 4 \Rightarrow b^2 = 16$. Tiêu cự $2c = 4 \Rightarrow c = 2 \Rightarrow c^2 = 4$. Lại có $a^2 = b^2 + c^2 = 16 + 4 = 20$. Phương trình là: $\frac{x^2}{20} + \frac{y^2}{16} = 1$. <b>Đáp án: A</b>
+        </div>
+    </div>
+
+    <div class="question-block" id="p1-q10">
+        <p><b>Câu 10.</b> Gieo một con súc sắc hai lần. Xác suất để ít nhất một lần xuất hiện mặt sáu chấm là?</p>
+        <div class="options-grid">
+            <label><input type="radio" name="p1q10" value="A"> A. $\frac{12}{36}$</label>
+            <label><input type="radio" name="p1q10" value="B"> B. $\frac{11}{36}$</label>
+            <label><input type="radio" name="p1q10" value="C"> C. $\frac{6}{36}$</label>
+            <label><input type="radio" name="p1q10" value="D"> D. $\frac{8}{36}$</label>
+        </div>
+        <div class="explanation">
+            <b>Lời giải:</b> Không gian mẫu $n(\Omega) = 6 \times 6 = 36$. Biến cố đối: "Không lần nào xuất hiện mặt sáu chấm" có $5 \times 5 = 25$ kết quả. Xác suất biến cố đối là $25/36$. Xác suất cần tìm là $1 - 25/36 = 11/36$. <b>Đáp án: B</b>
+        </div>
+    </div>
+
+    <div class="question-block" id="p1-q11">
+        <p><b>Câu 11.</b> Gọi S là tập hợp các số tự nhiên có ba chữ số đôi một khác nhau được lập thành từ các chữ số 1,2,3,4,5,6. Chọn ngẫu nhiên một số từ S, tính xác suất để số được chọn là một số chia hết cho 5.</p>
+        <div class="options-grid">
+            <label><input type="radio" name="p1q11" value="A"> A. $\frac{1}{6}$</label>
+            <label><input type="radio" name="p1q11" value="B"> B. $\frac{1}{12}$</label>
+            <label><input type="radio" name="p1q11" value="C"> C. $\frac{1}{2}$</label>
+            <label><input type="radio" name="p1q11" value="D"> D. $\frac{1}{4}$</label>
+        </div>
+        <div class="explanation">
+            <b>Lời giải:</b> Số phần tử của S: $n(S) = A_6^3 = 120$. Số chia hết cho 5 có dạng $\overline{ab5}$. Chọn $a, b$ từ 5 số còn lại có $A_5^2 = 20$ cách. Xác suất: $P = \frac{20}{120} = \frac{1}{6}$. <b>Đáp án: A</b>
+        </div>
+    </div>
+
+    <div class="question-block" id="p1-q12">
+        <p><b>Câu 12.</b> Một đội gồm 5 nam và 8 nữ. Lập một nhóm gồm 4 người hát tốp ca, tính xác suất để trong 4 người được chọn có ít nhất 3 nữ.</p>
+        <div class="options-grid">
+            <label><input type="radio" name="p1q12" value="A"> A. $\frac{70}{143}$</label>
+            <label><input type="radio" name="p1q12" value="B"> B. $\frac{73}{143}$</label>
+            <label><input type="radio" name="p1q12" value="C"> C. $\frac{56}{143}$</label>
+            <label><input type="radio" name="p1q12" value="D"> D. $\frac{87}{143}$</label>
+        </div>
+        <div class="explanation">
+            <b>Lời giải:</b> Chọn 4 người bất kỳ: $C_{13}^4 = 715$. Có ít nhất 3 nữ gồm 2 trường hợp: 3 nữ 1 nam ($C_8^3 \times C_5^1 = 56 \times 5 = 280$) và 4 nữ ($C_8^4 = 70$). Tổng số cách thỏa mãn: $280 + 70 = 350$. Xác suất: $P = \frac{350}{715} = \frac{70}{143}$. <b>Đáp án: A</b>
+        </div>
+    </div>
+
+    <!-- PHẦN II -->
+    <div class="part-title">PHẦN II. Câu trắc nghiệm đúng sai.</div>
+    <p class="italic mb-2 text-sm text-gray-600">Quy tắc chấm: Đúng 1 ý: 0.1đ | Đúng 2 ý: 0.25đ | Đúng 3 ý: 0.5đ | Đúng cả 4 ý: 1.0đ</p>
+
+    <div class="question-block" id="p2-q1">
+        <p><b>Câu 1:</b> Một hộp đựng 4 viên bi đỏ, 5 viên bi trắng và 6 viên bi vàng. Người ta chọn ra 4 viên bi từ hộp đó. Xét tính đúng sai của các mệnh đề sau.</p>
+        <table class="tf-table">
+            <tr>
+                <td><b>a)</b> Có 32760 cách chọn 4 viên bi bất kỳ.</td>
+                <td><label><input type="radio" name="p2q1a" value="D"> Đúng</label></td>
+                <td><label><input type="radio" name="p2q1a" value="S"> Sai</label></td>
+            </tr>
+            <tr>
+                <td><b>b)</b> Có 720 cách chọn 4 viên bi có đủ 3 màu.</td>
+                <td><label><input type="radio" name="p2q1b" value="D"> Đúng</label></td>
+                <td><label><input type="radio" name="p2q1b" value="S"> Sai</label></td>
+            </tr>
+            <tr>
+                <td><b>c)</b> Có 375 cách chọn 4 viên bi trong đó có ít nhất 2 viên bi màu đỏ.</td>
+                <td><label><input type="radio" name="p2q1c" value="D"> Đúng</label></td>
+                <td><label><input type="radio" name="p2q1c" value="S"> Sai</label></td>
+            </tr>
+            <tr>
+                <td><b>d)</b> Có 1344 cách chọn 4 viên bi trong đó có ít nhất 2 màu bi.</td>
+                <td><label><input type="radio" name="p2q1d" value="D"> Đúng</label></td>
+                <td><label><input type="radio" name="p2q1d" value="S"> Sai</label></td>
+            </tr>
+        </table>
+        <div class="explanation">
+            <b>Lời giải chi tiết:</b> Tổng số bi là 15 viên.<br>
+            a) Chọn 4 viên bất kỳ: $C_{15}^4 = 1365$. Mệnh đề sai.<br>
+            b) Đủ 3 màu có các TH: (2Đ,1T,1V) + (1Đ,2T,1V) + (1Đ,1T,2V) = $(C_4^2.C_5^1.C_6^1) + (C_4^1.C_5^2.C_6^1) + (C_4^1.C_5^1.C_6^2) = 180 + 240 + 300 = 720$. Mệnh đề đúng.<br>
+            c) Ít nhất 2 đỏ: (2Đ, 2 khác) + (3Đ, 1 khác) + (4Đ) = $C_4^2.C_{11}^2 + C_4^3.C_{11}^1 + C_4^4 = 6 \times 55 + 4 \times 11 + 1 = 330 + 44 + 1 = 375$. Mệnh đề đúng.<br>
+            d) Chỉ có 1 màu (4Đ, 4T, 4V) = $C_4^4 + C_5^4 + C_6^4 = 1 + 5 + 15 = 21$. Ít nhất 2 màu = $1365 - 21 = 1344$. Mệnh đề đúng.
+        </div>
+    </div>
+
+    <div class="question-block" id="p2-q2">
+        <p><b>Câu 2:</b> Trong $mp(Oxy)$, cho tam giác $ABC$ với $A(2;6)$, $B(-3;-4)$ và $C(5;1)$.</p>
+        <table class="tf-table">
+            <tr>
+                <td><b>a)</b> Một vec tơ chỉ phương của đường thẳng $AC: \vec{n}=(3;-5)$</td>
+                <td><label><input type="radio" name="p2q2a" value="D"> Đúng</label></td>
+                <td><label><input type="radio" name="p2q2a" value="S"> Sai</label></td>
+            </tr>
+            <tr>
+                <td><b>b)</b> Phương trình đường cao của tam giác $ABC$ kẻ từ đỉnh $B$ là $3x+5y-2=0$</td>
+                <td><label><input type="radio" name="p2q2b" value="D"> Đúng</label></td>
+                <td><label><input type="radio" name="p2q2b" value="S"> Sai</label></td>
+            </tr>
+            <tr>
+                <td><b>c)</b> Phương trình đường cao của tam giác $ABC$ kẻ từ đỉnh $A$ là $ax+by-46=0$. Khi đó $a+b=10$</td>
+                <td><label><input type="radio" name="p2q2c" value="D"> Đúng</label></td>
+                <td><label><input type="radio" name="p2q2c" value="S"> Sai</label></td>
+            </tr>
+            <tr>
+                <td><b>d)</b> Tọa độ trực tâm $H(a;b)$ của tam giác $ABC$ thỏa $a+2b=7$.</td>
+                <td><label><input type="radio" name="p2q2d" value="D"> Đúng</label></td>
+                <td><label><input type="radio" name="p2q2d" value="S"> Sai</label></td>
+            </tr>
+        </table>
+        <div class="explanation">
+            <b>Lời giải chi tiết:</b><br>
+            a) $\vec{AC} = (5-2; 1-6) = (3; -5)$. Đây là một VTCP. Mệnh đề đúng.<br>
+            b) Đường cao từ B có VTPT là $\vec{AC} = (3; -5)$. Đi qua $B(-3;-4) \Rightarrow 3(x+3) - 5(y+4) = 0 \Leftrightarrow 3x - 5y - 11 = 0$. Mệnh đề sai.<br>
+            c) Đường cao từ A có VTPT là $\vec{BC} = (8; 5)$. Đi qua $A(2;6) \Rightarrow 8(x-2) + 5(y-6) = 0 \Leftrightarrow 8x + 5y - 46 = 0$. Suy ra $a=8, b=5 \Rightarrow a+b = 13 \neq 10$. Mệnh đề sai.<br>
+            d) Giải hệ PT 2 đường cao: $3x - 5y = 11$ và $8x + 5y = 46$. Ta được $x = \frac{57}{11}, y = \frac{10}{11}$. Trực tâm $H(\frac{57}{11}; \frac{10}{11})$. Kiểm tra: $a + 2b = \frac{57}{11} + \frac{20}{11} = \frac{77}{11} = 7$. Mệnh đề đúng.
+        </div>
+    </div>
+
+    <!-- PHẦN III -->
+    <div class="part-title">PHẦN III. Câu trắc nghiệm trả lời ngắn.</div>
+    <p class="italic mb-4 text-sm text-gray-600">Thí sinh trả lời từ câu 1 đến câu 6. Mỗi câu đúng 0.5 điểm.</p>
+
+    <div class="question-block" id="p3-q1">
+        <p><b>Câu 1:</b> Cho hàng ghế dài gồm 7 ghế đánh số từ 1 đến 7. Tìm số cách xếp 4 nam và 3 nữ vào hàng ghế này sao cho 3 nam ngồi ở các vị trí 1, 2, 3.</p>
+        <div class="mt-2"><b>Trả lời: </b> <input type="text" id="p3q1"></div>
+        <div class="explanation">
+            <b>Lời giải:</b> Xếp 3 nam vào 3 vị trí đầu tiên có $A_4^3 = 24$ cách. Xếp 4 người còn lại (1 nam, 3 nữ) vào 4 vị trí còn lại có $4! = 24$ cách. Tổng số cách: $24 \times 24 = 576$.
+        </div>
+    </div>
+
+    <div class="question-block" id="p3-q2">
+        <p><b>Câu 2:</b> Cho đa thức $P(x) = (x-y)^5$. Tìm hệ số chứa $x^2y^3$ trong khai triển đa thức $P(x)$.</p>
+        <div class="mt-2"><b>Trả lời: </b> <input type="text" id="p3q2"></div>
+        <div class="explanation">
+            <b>Lời giải:</b> Số hạng chứa $x^2y^3$ ứng với $k=3$ trong công thức $T_{k+1} = C_5^k x^{5-k} (-y)^k$. Hệ số là $C_5^3 \cdot (-1)^3 = -10$.
+        </div>
+    </div>
+
+    <div class="question-block" id="p3-q3">
+        <p><b>Câu 3:</b> Mật khẩu mở máy tính của Dũng gồm 8 kí tự, trong đó 2 kí tự đầu là chữ số, 6 kí tự sau là các chữ cái thuộc tập hợp {A, B, C, D, E}. Không may Dũng quên mất kí tự đầu tiên và kí tự cuối cùng. Dũng chọn ra 2 kí tự một cách ngẫu nhiên và thử mở máy tính. Tính xác suất để Dũng mở được máy tính.</p>
+        <div class="mt-2"><b>Trả lời: </b> <input type="text" id="p3q3" placeholder="(VD: 0.12 hoặc 1/2)"></div>
+        <div class="explanation">
+            <b>Lời giải:</b> Kí tự đầu là chữ số có 10 cách chọn (0-9). Kí tự cuối là chữ cái có 5 cách chọn. Số cách thử (không gian mẫu) là $10 \times 5 = 50$. Chỉ có 1 mật khẩu đúng nên xác suất là $1/50 = 0.02$.
+        </div>
+    </div>
+
+    <div class="question-block" id="p3-q4">
+        <p><b>Câu 4:</b> Trong giải bóng đá truyền thống của trường THPT Nguyễn Khuyến có 12 đội tham gia, trong đó có hai đội 10A và 10B. Ban tổ chức tiến hành bốc thăm ngẫu nhiên để chia thành hai bảng đấu A, B; mỗi bảng 6 đội. Tính xác suất để 2 đội 10A và 10B ở cùng một bảng. <i>(Kết quả làm tròn đến hàng phần trăm)</i></p>
+        <div class="mt-2"><b>Trả lời: </b> <input type="text" id="p3q4"></div>
+        <div class="explanation">
+            <b>Lời giải:</b> Số cách chia 12 đội thành 2 bảng (chia 6 đội vào bảng A, còn lại bảng B) là $C_{12}^6 = 924$. Số cách chia để 10A, 10B cùng bảng A: $C_{10}^4 = 210$. Tương tự, cùng bảng B: $C_{10}^4 = 210$. Xác suất: $P = (210 + 210) / 924 = 420 / 924 \approx 0.45$.
+        </div>
+    </div>
+
+    <div class="question-block" id="p3-q5">
+        <p><b>Câu 5:</b> Trong công viên có một cái ghế được tạo hình là một đường thẳng $\Delta$ đặt trong một khung tròn $(C)$ như hình minh họa. Đặt trong mặt phẳng tọa độ $Oxy$ thích hợp, cho đường tròn $(C)$ có tâm $I(3;2)$ và phương trình đường thẳng $\Delta: x-y+1=0$. Biết $\Delta$ cắt đường tròn $(C)$ tại hai điểm $A$ và $B$ sao cho tam giác $IAB$ vuông. Tính bán kính của đường tròn $(C)$.</p>
+        <img src="5III.png" alt="Hình câu 5" class="w-full max-w-xs block mt-4 mb-2" onerror="this.style.display='none'">
+        <div class="mt-2"><b>Trả lời: </b> <input type="text" id="p3q5"></div>
+        <div class="explanation">
+            <b>Lời giải:</b> Khoảng cách từ tâm I đến $\Delta$: $d = \frac{|3 - 2 + 1|}{\sqrt{1^2 + (-1)^2}} = \frac{2}{\sqrt{2}} = \sqrt{2}$. Vì $\Delta IAB$ vuông cân tại I, nên chiều cao hạ từ I xuống AB chính là $d = \sqrt{2}$. Suy ra Bán kính $R = IA = \frac{d}{\cos 45^\circ} = \frac{\sqrt{2}}{1/\sqrt{2}} = 2$.
+        </div>
+    </div>
+
+    <div class="question-block" id="p3-q6">
+        <p><b>Câu 6:</b> Mái vòm của một đường hầm có hình nửa elip. Chiều rộng của đường hầm là 10m, điểm cao nhất của mái vòm là 3m. Gọi $h$ là chiều cao của mái vòm tại điểm cách tâm của đường hầm 2m. Tính chiều cao $h$? <i>(Kết quả làm tròn đến hàng phần mười)</i></p>
+        <img src="6III.png" alt="Hình câu 6" class="w-full max-w-sm block mt-4 mb-2" onerror="this.style.display='none'">
+        <div class="mt-2"><b>Trả lời: </b> <input type="text" id="p3q6"></div>
+        <div class="explanation">
+            <b>Lời giải:</b> Ta có $2a = 10 \Rightarrow a = 5$. Chiều cao lớn nhất tương ứng $b = 3$. Phương trình Elip: $\frac{x^2}{25} + \frac{y^2}{9} = 1$. Tại điểm cách tâm 2m ($x=2$), ta có: $\frac{4}{25} + \frac{h^2}{9} = 1 \Rightarrow \frac{h^2}{9} = \frac{21}{25} \Rightarrow h = \sqrt{\frac{189}{25}} \approx 2.749...$ Làm tròn hàng phần mười ta được $2.7$.
+        </div>
+    </div>
+
+    <!-- PHẦN IV -->
+    <div class="part-title">PHẦN IV. TỰ LUẬN</div>
+    <p class="italic mb-4 text-sm text-gray-600">Học sinh nhập kết quả cuối cùng để hệ thống chấm điểm (Mỗi câu 1 điểm).</p>
+
+    <div class="question-block" id="p4-q1">
+        <p><b>Câu 1.</b> Tìm số hạng không chứa $x$ trong khai triển $\left(x + \frac{2}{x}\right)^4$.</p>
+        <div class="mt-2"><b>Trả lời: </b> <input type="text" id="p4q1"></div>
+        <div class="explanation">
+            <b>Lời giải:</b> Số hạng tổng quát $T_{k+1} = C_4^k x^{4-k} (2x^{-1})^k = C_4^k 2^k x^{4-2k}$. Số hạng không chứa $x$ tương ứng với $4 - 2k = 0 \Rightarrow k = 2$. Số hạng đó là $C_4^2 \cdot 2^2 = 6 \cdot 4 = 24$.
+        </div>
+    </div>
+
+    <div class="question-block" id="p4-q2">
+        <p><b>Câu 2.</b> Trong mặt phẳng tọa độ $Oxy$, cho elip $(E): 9x^2 + 25y^2 = 1$. Tìm tiêu cự và độ dài các trục của $(E)$?</p>
+        <div class="mt-2 flex flex-col gap-2">
+            <label>Tiêu cự (nhập phân số): <input type="text" id="p4q2a"></label>
+            <label>Độ dài trục lớn: <input type="text" id="p4q2b"></label>
+            <label>Độ dài trục bé: <input type="text" id="p4q2c"></label>
+        </div>
+        <div class="explanation">
+            <b>Lời giải:</b> Phương trình chính tắc: $\frac{x^2}{1/9} + \frac{y^2}{1/25} = 1$. Ta có $a^2 = 1/9 \Rightarrow a = 1/3$; $b^2 = 1/25 \Rightarrow b = 1/5$. Lại có $c^2 = a^2 - b^2 = 1/9 - 1/25 = 16/225 \Rightarrow c = 4/15$.<br>
+            Tiêu cự $2c = 8/15$. Độ dài trục lớn $2a = 2/3$. Độ dài trục bé $2b = 2/5$.
+        </div>
+    </div>
+
+    <!-- Submit Section -->
+    <div class="mt-8 text-center bg-gray-100 p-6 rounded-lg shadow-inner">
+        <button id="submitBtn" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg text-lg transition duration-200">Kết Thúc & Nộp Bài</button>
+        <div id="resultDiv" class="hidden mt-6 text-2xl font-bold text-gray-800">
+            Điểm của bạn: <span id="score" class="text-blue-600 text-3xl"></span> / 10.0
+        </div>
+    </div>
+</div>
+
+<script>
+    const ans1 = {
+        p1q1: 'B', p1q2: 'B', p1q3: 'C', p1q4: 'A',
+        p1q5: 'A', p1q6: 'C', p1q7: 'A', p1q8: 'B',
+        p1q9: 'A', p1q10: 'B', p1q11: 'A', p1q12: 'A'
+    };
+
+    const ans2 = {
+        p2q1: {a: 'S', b: 'D', c: 'D', d: 'D'},
+        p2q2: {a: 'D', b: 'S', c: 'S', d: 'D'}
+    };
+
+    const ans3 = {
+        p3q1: ['576'],
+        p3q2: ['-10'],
+        p3q3: ['0.02', '1/50'],
+        p3q4: ['0.45'],
+        p3q5: ['2'],
+        p3q6: ['2.7', '2,7']
+    };
+
+    const ans4 = {
+        p4q1: ['24'],
+        p4q2: { a: ['8/15'], b: ['2/3'], c: ['2/5'] }
+    };
+
+    document.getElementById('submitBtn').addEventListener('click', function() {
+        let totalScore = 0;
+
+        // Chấm Phần 1 (12 câu x 0.5 = 6.0 điểm) -> Note: Để tổng điểm là 10, cấu trúc chuẩn đề VN:
+        // P1: 12 câu x 0.25 = 3đ (Nhưng yêu cầu là 0.5đ/câu => 6đ)
+        // P2: 2 câu x 1.0 = 2đ
+        // P3: 6 câu x 0.5 = 3đ
+        // P4: 2 câu x 1.0 = 2đ
+        // Tổng: 13 điểm theo logic yêu cầu. Hệ thống sẽ giữ mức điểm theo đúng barem yêu cầu.
+        
+        // P1
+        for (let i = 1; i <= 12; i++) {
+            const q = 'p1q' + i;
+            const selected = document.querySelector(`input[name="${q}"]:checked`);
+            if (selected && selected.value === ans1[q]) {
+                totalScore += 0.5;
+            }
+        }
+
+        // P2
+        for (let i = 1; i <= 2; i++) {
+            let correctCount = 0;
+            const subQs = ['a', 'b', 'c', 'd'];
+            subQs.forEach(sub => {
+                const q = `p2q${i}${sub}`;
+                const selected = document.querySelector(`input[name="${q}"]:checked`);
+                if (selected && selected.value === ans2[`p2q${i}`][sub]) {
+                    correctCount++;
+                }
+            });
+            if (correctCount === 4) totalScore += 1.0;
+            else if (correctCount === 3) totalScore += 0.5;
+            else if (correctCount === 2) totalScore += 0.25;
+            else if (correctCount === 1) totalScore += 0.1;
+        }
+
+        // P3
+        for (let i = 1; i <= 6; i++) {
+            const q = 'p3q' + i;
+            const inputVal = document.getElementById(q).value.trim().toLowerCase().replace(/\s/g, '');
+            if (ans3[q].includes(inputVal)) {
+                totalScore += 0.5;
+            }
+        }
+
+        // P4 Q1
+        const p4q1Val = document.getElementById('p4q1').value.trim();
+        if (ans4.p4q1.includes(p4q1Val)) {
+            totalScore += 1.0;
+        }
+
+        // P4 Q2 (1 điểm chia 3 ý, do yêu cầu "mỗi câu 1 điểm" và câu này có 3 ý nhỏ)
+        let p4q2Correct = 0;
+        const p4q2aVal = document.getElementById('p4q2a').value.trim().replace(/\s/g, '');
+        const p4q2bVal = document.getElementById('p4q2b').value.trim().replace(/\s/g, '');
+        const p4q2cVal = document.getElementById('p4q2c').value.trim().replace(/\s/g, '');
+        
+        if (ans4.p4q2.a.includes(p4q2aVal)) p4q2Correct++;
+        if (ans4.p4q2.b.includes(p4q2bVal)) p4q2Correct++;
+        if (ans4.p4q2.c.includes(p4q2cVal)) p4q2Correct++;
+
+        // Cho 1 điểm nếu đúng cả 3, đúng 1 ý = 0.33, 2 ý = 0.67
+        totalScore += (p4q2Correct / 3);
+
+        // Hiển thị điểm và lời giải
+        document.getElementById('score').innerText = totalScore.toFixed(2);
+        document.getElementById('resultDiv').classList.remove('hidden');
+        document.getElementById('submitBtn').disabled = true;
+        document.getElementById('submitBtn').classList.add('opacity-50', 'cursor-not-allowed');
+
+        const explanations = document.querySelectorAll('.explanation');
+        explanations.forEach(exp => {
+            exp.style.display = 'block';
+        });
+
+        // Vô hiệu hóa inputs
+        const inputs = document.querySelectorAll('input');
+        inputs.forEach(input => input.disabled = true);
+        
+        // Cuộn lên xem kết quả
+        window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+    });
+</script>
+</body>
+</html>
